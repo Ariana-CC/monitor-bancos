@@ -103,11 +103,14 @@ EMPRESAS_COL = [
     {"ticker": "GRUPOAVAL", "nombre": "Grupo Aval", "razon_social": "GRUPO AVAL ACCIONES Y VALORES S.A."},
     {"ticker": "CORFICOLCF", "nombre": "Corficolombiana",
      "razon_social": "CORPORACION FINANCIERA COLOMBIANA S.A."},
-    # Davibank (ex Scotiabank Colpatria) y Porvenir NO figuraban en el buscador de
-    # entidades del SIMEV (28/12/2026). Se buscan por palabras contenidas en el nombre,
-    # por si publican: basta con que el nombre tenga TODAS las palabras de un grupo.
-    {"ticker": "DAVIBANK", "nombre": "Davibank",
+    # Davibank (ex Scotiabank Colpatria) figura en el SIMEV como "LAMBDA BANK S.A."
+    # (verificado el 28/12/2026). Se dejan también "DAVIBANK" y "SCOTIABANK COLPATRIA"
+    # por si cambia el nombre registrado.
+    {"ticker": "DAVIBANK", "nombre": "Davibank (Lambda Bank)", "razon_social": "LAMBDA BANK S.A.",
      "contiene": [["DAVIBANK"], ["SCOTIABANK", "COLPATRIA"]]},
+    # Porvenir NO figura en el buscador de entidades del SIMEV (28/12/2026; solo aparecen
+    # las AFP Protección y una de Santander en liquidación). Se busca por palabras
+    # contenidas en el nombre, por si alguna vez publica: deben estar TODAS las del grupo.
     {"ticker": "PORVENIR", "nombre": "Porvenir", "contiene": [["PORVENIR", "PENSIONES"]]},
 ]
 SIMEV_URL = "https://www.superfinanciera.gov.co/SIMEV2/informacionrelevantegeneral"
