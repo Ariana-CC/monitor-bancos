@@ -1,0 +1,24 @@
+{
+ "empresas_cmf_iniciadas": [
+  "BCI",
+  "BCI-GROUP",
+  "BSANTANDER",
+  "CHILE",
+  "ITAUCL"
+ ],
+ "fallas": {},
+ "fuentes_iniciadas": [
+  "BVL",
+  "CMF",
+  "SIMEV",
+  "SMV"
+ ],
+ "heartbeat": "2026-12-28T19:47:54.261247-05:00",
+ "vistos": {
+  "SIMEV:e7049ef9740a3d51": {
+   "fuente": "SIMEV",
+   "t": "2026-12-28T16:15:29-05:00",
+   "ticker": "GRUPOAVAL"
+  }
+ }
+}
