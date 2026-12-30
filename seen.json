@@ -15,6 +15,11 @@
  ],
  "heartbeat": "2026-12-28T19:47:54.261247-05:00",
  "vistos": {
+  "BVL:https://documents.bvl.com.pe/hhii/B80020/20261229184801/RESPUESTA32OFICIO32659445202645SMV.PDF": {
+   "fuente": "BVL",
+   "t": "2026-12-29T18:54:06-05:00",
+   "ticker": "INTERBANK"
+  },
   "CMF:2026120810791": {
    "fuente": "CMF",
    "t": "2026-12-29T16:02:19-05:00",
@@ -24,6 +29,11 @@
    "fuente": "SIMEV",
    "t": "2026-12-28T16:15:29-05:00",
    "ticker": "GRUPOAVAL"
+  },
+  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={2035C4A2-0000-C31F-84BA-0BD10DB354E1}": {
+   "fuente": "SMV",
+   "t": "2026-12-29T18:48:00-05:00",
+   "ticker": "INTERBANK"
   }
  }
 }
