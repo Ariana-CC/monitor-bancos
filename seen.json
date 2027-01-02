@@ -30,6 +30,16 @@
    "t": "2026-12-31T10:31:31-05:00",
    "ticker": "BCI-GROUP"
   },
+  "SIMEV:a1e5f7bb5763ab92": {
+   "fuente": "SIMEV",
+   "t": "2027-01-01T18:27:26-05:00",
+   "ticker": "DAVIGROUP"
+  },
+  "SIMEV:e0482c34c916650b": {
+   "fuente": "SIMEV",
+   "t": "2027-01-01T18:31:08-05:00",
+   "ticker": "DAVIGROUP"
+  },
   "SIMEV:e7049ef9740a3d51": {
    "fuente": "SIMEV",
    "t": "2026-12-28T16:15:29-05:00",
